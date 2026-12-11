@@ -1,0 +1,16 @@
+
+mergeroom bench  ·  node v22.23.5  ·  Intel(R) Xeon(R) Processor @ 2.10GHz × 2
+
+heap per character (100k random inserts)                       268  bytes
+local typing, append (chars/s)                             376,138  chars/s
+local random inserts + 20% deletes                         301,867  ops/s
+remote apply, random edits                               1,076,742  ops/s
+parse + load 100k-char snapshot                               71.6  ms
+snapshot size, 100k chars random-built                       1,552  KiB
+server, strict (fsync before ack), 32 writers                3,115  ops/s
+  fsyncs issued for that run                                    27  for 16000 ops
+server, relaxed (no fsync), 32 writers                       3,489  ops/s
+keystroke to remote screen, p50 (20 clients, fsync on)        3.09  ms
+keystroke to remote screen, p99                               6.33  ms
+cold start, replay 100,000-op log until first read             122  ms
+

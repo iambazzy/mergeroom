@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1280px;height:640px;background:#f4efe6;font-family:'Inter',sans-serif;color:#1c1917;position:relative;overflow:hidden}
+.grain{position:absolute;inset:0;background:radial-gradient(1100px 500px at 78% 40%,#fff8ec 0,transparent 70%)}
+.rule{position:absolute;left:72px;top:72px;width:56px;height:6px;background:#e4572e;border-radius:3px}
+.logo{position:absolute;left:72px;top:118px;font:600 104px/1 'Lora',serif;letter-spacing:-3px}
+.logo b{color:#e4572e;font-weight:600}
+.tag{position:absolute;left:76px;top:262px;width:610px;font:500 30px/1.35 'Lora',serif;color:#44403c}
+.tag i{font-style:italic;color:#1c1917}
+.chips{position:absolute;left:76px;top:448px;display:flex;gap:10px;width:600px}
+.chips span{font:600 16px 'Inter';padding:9px 15px;border:1.5px solid #1c1917;border-radius:99px;background:#fffdf8}
+.url{position:absolute;left:76px;bottom:58px;font:500 20px 'DejaVu Sans Mono';color:#78716c}
+.doc{position:absolute;left:700px;top:70px;width:510px;height:470px;background:#fffdf8;border-radius:18px;border:1.5px solid #e7ddc9;box-shadow:0 30px 60px -20px #3a2a1050,0 4px 0 #e7ddc9;padding:40px 40px;transform:rotate(1.4deg)}
+.doc h4{font:600 26px 'Lora',serif;margin-bottom:22px}
+.l{font:500 21px/2.05 'Lora',serif;color:#292524;position:relative;white-space:nowrap}
+.c{display:inline-block;position:relative;width:0;height:1.15em;vertical-align:text-bottom}
+.c:before{content:"";position:absolute;left:-1px;top:0;bottom:0;width:3px;border-radius:2px;background:var(--k)}
+.c em{position:absolute;left:-1px;top:-21px;background:var(--k);color:#fff;font:700 13px 'Inter';font-style:normal;padding:3px 8px 3px;border-radius:6px 6px 6px 0;white-space:nowrap}
+.hl{background:#e4572e22}
+.badge{position:absolute;left:742px;top:520px;transform:rotate(-2deg);background:#1c1917;color:#fffdf8;font:600 18px 'Inter';padding:12px 20px;border-radius:12px;box-shadow:0 12px 24px -8px #0006}
+.badge u{text-decoration:none;color:#ffb199}
+svg{position:absolute;left:0;top:0}
+</style></head><body><div class="grain"></div>
+
+<div class="rule"></div>
+<div class="logo">merge<b>room</b></div>
+<div class="tag">A real-time collaboration server where <i>concurrent edits always merge</i> — even offline.</div>
+<div class="chips"><span>CRDT sync</span><span>WebSockets</span><span>Write-ahead log</span></div>
+<div class="url">github.com/iambazzy/mergeroom</div>
+<div class="doc"><h4>Launch notes</h4>
+<div class="l">Launch checklist</div><div class="l">&nbsp;</div>
+<div class="l">- Freeze the schema<span class="c" style="--k:#d97706"><em>Ada</em></span> on Friday</div>
+<div class="l">- Ship the migration behind a flag</div>
+<div class="l">- Write the rollback plan<span class="c" style="--k:#2563eb"><em>Lin</em></span></div>
+<div class="l"><span class="hl">- Page the on-call before cutover</span></div>
+<div class="l">- Update the status page<span class="c" style="--k:#16a34a"><em>Sam</em></span></div>
+<div class="l">&nbsp;</div>
+</div>
+<div class="badge">3 offline edits → <u>merged, no conflicts</u></div>
+</body></html>
