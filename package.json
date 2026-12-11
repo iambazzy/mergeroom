@@ -1,0 +1,61 @@
+{
+  "name": "mergeroom",
+  "version": "0.1.0",
+  "description": "Self-hosted real-time collaboration server: CRDT text sync over WebSockets, offline edits that merge, live cursors, crash-safe write-ahead log and time-travel history. A tiny Google Docs / Figma-style backend in TypeScript.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Mohammad Basit",
+    "url": "https://github.com/iambazzy"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node scripts/build-web.ts && node src/server/main.ts",
+    "build:web": "node scripts/build-web.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/build-web.ts && node --test --test-reporter=spec \"test/**/*.test.ts\"",
+    "bench": "node --expose-gc bench/run.ts",
+    "shoot": "node scripts/shoot.ts",
+    "banner": "node scripts/render-banner.ts"
+  },
+  "dependencies": {
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.0",
+    "typescript": "^7.0.2"
+  },
+  "keywords": [
+    "crdt",
+    "real-time",
+    "collaboration",
+    "collaborative-editing",
+    "websocket",
+    "offline-first",
+    "operational-transformation",
+    "yjs-alternative",
+    "google-docs",
+    "local-first",
+    "sync-engine",
+    "write-ahead-log",
+    "presence",
+    "typescript",
+    "nodejs",
+    "distributed-systems",
+    "rga"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iambazzy/mergeroom.git"
+  },
+  "homepage": "https://github.com/iambazzy/mergeroom#readme",
+  "bugs": {
+    "url": "https://github.com/iambazzy/mergeroom/issues"
+  },
+  "private": true
+}
